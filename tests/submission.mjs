@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const source=fs.readFileSync(new URL('../dist/app.js',import.meta.url),'utf8').replace('await initDB();','');
+const stub={addEventListener(){},innerHTML:'',classList:{add(){},remove(){}},focus(){}};
+let calls=0;const opened=[];
+const sandbox={console,structuredClone,Blob,TextEncoder,Uint8Array,Int32Array,DataView,Map,URL,atob,setTimeout:()=>0,clearTimeout(){},Image:class{},requestAnimationFrame:fn=>fn(),location:{pathname:'/demo',protocol:'https:'},fetch:()=>{calls++;throw Error('Review must not fetch')},indexedDB:{open(name){opened.push(name);throw Error('Storage unavailable')}},document:{querySelector:()=>stub,querySelectorAll:()=>[],addEventListener(){},activeElement:null},window:{scrollTo(){}}};
+vm.createContext(sandbox);vm.runInContext(source,sandbox);const run=s=>vm.runInContext(s,sandbox);
+await run('initDB()');assert.deepEqual(opened,['madeglobal-review-v1']);assert.ok(stub.innerHTML.includes('开始 3 分钟导览'));assert.ok(stub.innerHTML.includes('非')||stub.innerHTML.includes('历史真实结果回放'));
+await run('beginSubmission(false)');assert.equal(run('state.demoSession.id'),run('RECORDED_CASE.id'));assert.equal(run('state.step'),1);assert.ok(run('productReady()'));assert.equal(calls,0);
+await assert.rejects(run('apiRequest("/api/brief",{})'),/replay_offline/);assert.equal(calls,0);
+assert.equal(run('generate===generateTemplates'),true);assert.ok(!run('studioV3().includes("AI 生成这张物料")'));assert.ok(!run('studioV3().includes("OPENAI_API_KEY")'));assert.ok(!run('consultV2().includes("准备 AI 生图")'));
+for(const m of ['US','JP'])assert.ok(run(`acceptAIDraft('${m}',true)`));assert.equal(run('currentAI("US").delivery'),'replay');assert.equal(run('currentAI("JP").delivery'),'replay');
+run('state.name="Edited review";reviewWelcome=true;render()');await run('beginSubmission(false)');assert.equal(run('state.name'),'MORI 随行水杯');assert.equal(calls,0);
+const offline=source.replace('const REVIEW_BUILD=false;','const REVIEW_BUILD=true;');const local={...sandbox,location:{pathname:'/MadeGlobal_Submission.html',protocol:'file:'}};vm.createContext(local);vm.runInContext(offline,local);assert.equal(vm.runInContext('REVIEW_MODE',local),true);
+console.log('PASS Review route and offline build select isolated storage, work without IndexedDB, restore recorded case, reject API calls, and omit image configuration. No live calls.');
