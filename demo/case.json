@@ -1,0 +1,133 @@
+{
+  "id": "mori-bottle-20261206",
+  "recordedAt": "2026-12-06T14:40:35.877Z",
+  "reviewedAt": "2026-12-06T14:42:33.564637+00:00",
+  "facts": [
+    {
+      "id": "capacity",
+      "key": "capacity",
+      "label": "容量（ml）",
+      "value": "500",
+      "confirmed": true,
+      "answered": true
+    },
+    {
+      "id": "material",
+      "key": "material",
+      "label": "材质",
+      "value": "304 不锈钢",
+      "confirmed": true,
+      "answered": true
+    },
+    {
+      "id": "lid",
+      "key": "lid",
+      "label": "杯盖结构",
+      "value": "旋盖",
+      "confirmed": true,
+      "answered": true
+    }
+  ],
+  "research": {
+    "provider": "zhihu",
+    "query": "随行水杯 通勤 清洗 携带 选购",
+    "items": [
+      {
+        "id": "S5",
+        "title": "2026水杯好清洗推荐:通勤咖啡优先选少零件杯盖 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2107972841719194229",
+        "excerpt": "公开版编辑概述（非逐字原文）：该资料讨论通勤水杯的杯盖接缝、密封圈清洁，以及拆洗和晾干流程。它可启发日常打理方面的访谈问题，不能据此宣称 MORI 易清洁，也不能证明美日市场偏好。",
+        "author": "迪福伦母婴护理",
+        "retrievedAt": "2026-12-06T14:39:08.508Z",
+        "excerptKind": "editorial-summary-for-public-release"
+      }
+    ],
+    "retrievedAt": "2026-12-06T14:39:08.508Z"
+  },
+  "outputs": {
+    "US": {
+      "provider": "zhihu",
+      "model": "zhida-fast-1p5",
+      "createdAt": "2026-12-06T14:40:10.911Z",
+      "references": [
+        {
+          "id": "S5",
+          "title": "2026水杯好清洗推荐:通勤咖啡优先选少零件杯盖 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107972841719194229",
+          "excerpt": "公开版编辑概述（非逐字原文）：该资料讨论通勤水杯的杯盖接缝、密封圈清洁，以及拆洗和晾干流程。它可启发日常打理方面的访谈问题，不能据此宣称 MORI 易清洁，也不能证明美日市场偏好。",
+          "author": "迪福伦母婴护理",
+          "retrievedAt": "2026-12-06T14:39:08.508Z",
+          "excerptKind": "editorial-summary-for-public-release"
+        }
+      ],
+      "kind": "structured",
+      "summary": "以美国日常通勤者为假设场景，围绕 MORI 随行水杯在通勤途中带来的片刻从容展开创意：出售角度强调出门前顺手带上，生活角度强调路上的安静间隙，社交角度强调与同行者自然分享这一刻。文案只描写情境与动作，不涉及容量、材质、杯盖结构等规格，也不作性能、认证或使用效果承诺；关于通勤者实际清洁习惯与偏好均列为待确认。",
+      "copy": "Morning trains, late buses, and the walk between them. Make room for a quiet pause in your day. MORI is a familiar part of the everyday routine.",
+      "chineseSummary": "从清晨列车、晚班巴士与步行的通勤情境出发，为一天留出片刻停顿。MORI 作为日常物品出现在画面里，不承诺携带性能。",
+      "headlines": {
+        "selling": "Grab it on your way out.",
+        "lifestyle": "A quiet pause between stops.",
+        "social": "Your everyday, along for the ride."
+      },
+      "questions": [
+        "美国通勤者日常携带水杯时，最看重哪些非规格层面的体验（如手感、开合动作、携带方式）？",
+        "目标通勤者一天中哪些具体时刻最可能使用随行水杯，可作为文案情境素材？",
+        "“日常使用”这一价值点在目标客群访谈中具体指向哪些场景与语言表达？"
+      ],
+      "evidenceNotes": [
+        {
+          "sourceIds": [
+            "S5"
+          ],
+          "observation": "该摘录提出杯盖接缝与密封圈槽是清洁难点，并表示可拆部件更便于刷洗，结构简单则需清洁部位较少。",
+          "hypothesis": "美国通勤者可能同样在意杯盖日常打理是否省事，可作为后续创意与选品沟通的关注点。",
+          "question": "目标通勤者在真实使用中，对杯盖清洁步骤的容忍度与关注程度如何？"
+        }
+      ],
+      "humanEdited": true
+    },
+    "JP": {
+      "provider": "zhihu",
+      "model": "zhida-fast-1p5",
+      "createdAt": "2026-12-06T14:40:35.877Z",
+      "references": [
+        {
+          "id": "S5",
+          "title": "2026水杯好清洗推荐:通勤咖啡优先选少零件杯盖 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107972841719194229",
+          "excerpt": "公开版编辑概述（非逐字原文）：该资料讨论通勤水杯的杯盖接缝、密封圈清洁，以及拆洗和晾干流程。它可启发日常打理方面的访谈问题，不能据此宣称 MORI 易清洁，也不能证明美日市场偏好。",
+          "author": "迪福伦母婴护理",
+          "retrievedAt": "2026-12-06T14:39:08.508Z",
+          "excerptKind": "editorial-summary-for-public-release"
+        }
+      ],
+      "kind": "structured",
+      "summary": "面向本次设定的小空间生活者，用固定位置与日常停顿串联画面。参考资料提醒我们询问清洁与晾干习惯，但不将他牌的清洁特点转移到 MORI；画面与文案只表达生活情境。",
+      "copy": "朝の支度を終えたら、いつもの席でひと息。本を閉じる合間にも、一日の終わりにも。MORIのボトルと、小さな部屋で過ごす自分だけの時間。",
+      "chineseSummary": "早晨准备好后，在熟悉的位置休息一下；翻书间隙和一天结束时，让 MORI 水杯成为小空间里个人日常的一部分。没有清洁、热饮或性能承诺。",
+      "headlines": {
+        "selling": "いつもの場所に、私の一本。",
+        "lifestyle": "小さな部屋で、ひと息つく時間。",
+        "social": "今日も、ここでひと休み。"
+      },
+      "questions": [
+        "杯盖旋盖的实际开合手感与日常清洁步骤，是否适合文案提及「手入れ」情境？",
+        "500ml 容量在桌面与随身场景中的实际使用感受，是否需要访谈验证？",
+        "小空間生活者的真实一天节奏，如何安排杯子出现的时间点更自然？"
+      ],
+      "evidenceNotes": [
+        {
+          "sourceIds": [
+            "S5"
+          ],
+          "observation": "摘录把日常清洁的关注点放在杯盖接缝与密封圈槽，并建议按说明清理、充分晾干。",
+          "hypothesis": "本次创意尝试在小空间里表现水杯的固定摆放位置；这是一种场景假设，不说明产品易清洁或更省空间。",
+          "question": "目标使用者是否需要固定的收纳与晾干位置？应先访谈确认，且不能仅凭旋盖结构宣称容易清洗。"
+        }
+      ],
+      "humanEdited": true
+    }
+  },
+  "reviewNote": "基于真实知乎接口返回，经演示编辑审核。弱化了通勤携带保证，去掉热饮与清洁便利暗示；保留原文观点与待验证假设的区别。",
+  "publicReleaseNote": "公开仓库版：第三方长摘录已改为编辑概述，原文链接移除追踪参数。保留虚构产品事实、已审核的示例创意、来源归属与生成时间；无密钥、请求头、账号资料、用户私人照片或聊天记录。"
+}
