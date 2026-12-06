@@ -1,0 +1,11 @@
+.test-output/
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+node_modules/
+dist/app.js
+dist/server/
+MadeGlobal_Demo.html
+release/
