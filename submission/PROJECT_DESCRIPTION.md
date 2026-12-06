@@ -46,4 +46,4 @@
 
 ## 演示链接
 
-https://madeglobal-studio-jc.wakingsardine16.chatgpt.site/demo
+https://iivansjcc.github.io/kanshan-chuhai/

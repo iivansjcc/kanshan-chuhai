@@ -1,6 +1,6 @@
 # 看山出海演示说明
 
-在线体验：https://madeglobal-studio-jc.wakingsardine16.chatgpt.site/demo
+在线体验：https://iivansjcc.github.io/kanshan-chuhai/
 
 - [项目简介](PROJECT_DESCRIPTION.md)：用户、场景、创意与实现。
 - [能力边界](CAPABILITIES.md)：已实现功能及历史回放说明。
