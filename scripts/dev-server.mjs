@@ -1,0 +1,5 @@
+import http from 'node:http';
+import {readFile} from 'node:fs/promises';
+import api from '../worker/api.js';
+const host='127.0.0.1';
+http.createServer(async(req,res)=>{try{const url=new URL(req.url,'http://'+host+':4173');if(url.pathname.startsWith('/api/')){let body='';for await(const b of req){body+=b;if(Buffer.byteLength(body)>(url.pathname.startsWith('/api/image/')?9000000:16000)){res.writeHead(413);res.end();return}}const headers=new Headers(req.headers);headers.set('oai-authenticated-user-id','local-developer');const r=await api(new Request(url,{method:req.method,headers,body:['GET','HEAD'].includes(req.method)?undefined:body}),process.env);res.writeHead(r.status,Object.fromEntries(r.headers));res.end(Buffer.from(await r.arrayBuffer()));return}const data=await readFile(new URL('../MadeGlobal_Demo.html',import.meta.url));res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end(data)}catch{res.writeHead(500);res.end('Local preview failed')}}).listen(4173,host,()=>console.log('Local preview http://127.0.0.1:4173'));
