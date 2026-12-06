@@ -6,7 +6,9 @@
 
 ## 在线体验
 
-[打开评审 Demo](https://madeglobal-studio-jc.wakingsardine16.chatgpt.site/demo)
+[打开评审 Demo](https://iivansjcc.github.io/kanshan-chuhai/)
+
+公开网页无需登录 ChatGPT 或 GitHub。
 
 点击“开始 3 分钟导览”逐步体验，或“直接看美日成品”查看六张模板素材。评审模式无需 API 密钥，使用明确标注的真实接口历史结果回放；素材在浏览器本地排版、审核并导出。
 
@@ -66,6 +68,10 @@ python3 scripts/package-submission.py
 ```
 
 接口测试使用模拟上游，不消耗真实生成额度，也不能证明模型质量。打包输出在 `release/`，包括离线演示 HTML、演示 ZIP 和源码 ZIP。实时接口需要后端服务。
+
+## GitHub Pages 部署
+
+运行 `python3 build.py` 和 `python3 scripts/package-submission.py` 后，将生成的 `docs/index.html` 提交到仓库。GitHub Settings → Pages 使用 **Deploy from a branch / main / docs**。该页面内置样例图片、历史案例和脚本，可直接打开，也可下载后离线演示；外部来源链接仍需联网。静态评审页不调用实时 API，修改源码后需重新构建并提交 `docs/index.html`。
 
 ## 代码导航
 
